@@ -1,0 +1,19 @@
+body{
+    background-color: black;
+}
+h1,h2{
+    color: red;
+
+}
+header{
+    background-color: black;
+}
+
+
+footer{
+text-align: center;
+background-color: white;
+}
+image{
+    background-color: white;
+}
